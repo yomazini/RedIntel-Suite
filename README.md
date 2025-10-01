@@ -16,6 +16,8 @@
 
 ---
 
+---
+
 ## 🌊 What is RedIntel-Suite?
 
 ```
@@ -31,8 +33,8 @@
 
 **The Intelligence Pipeline:**
 ```
-                       RedScraperPro    →    RedOceanRadar    →    RedNexusPro
-                         (Extract)            (Analyze)             (Action)
+           RedScraperPro    →    RedOceanRadar    →    RedNexusPro    →    CryptoSleuth
+             (Extract)            (Analyze)             (Action)           (Investigate)
 ```
 
 **Why This Matters:**
@@ -43,7 +45,7 @@
 
 ---
 
-## 🔥 The Three-Tool Ecosystem
+## 🔥 The Four-Tool Ecosystem
 
 ### 🩸 RedScraperPro: Reddit Intelligence Extraction
 
@@ -129,6 +131,37 @@
 
 ---
 
+### 🕵️ CryptoSleuth: Blockchain Intelligence
+
+```
+ ██████╗██████╗ ██╗   ██╗██████╗ ████████╗ ██████╗ ███████╗██╗     ███████╗██╗   ██╗████████╗██╗  ██╗
+██╔════╝██╔══██╗╚██╗ ██╔╝██╔══██╗╚══██╔══╝██╔═══██╗██╔════╝██║     ██╔════╝██║   ██║╚══██╔══╝██║  ██║
+██║     ██████╔╝ ╚████╔╝ ██████╔╝   ██║   ██║   ██║███████╗██║     █████╗  ██║   ██║   ██║   ███████║
+██║     ██╔══██╗  ╚██╔╝  ██╔═══╝    ██║   ██║   ██║╚════██║██║     ██╔══╝  ██║   ██║   ██║   ██╔══██║
+╚██████╗██║  ██║   ██║   ██║        ██║   ╚██████╔╝███████║███████╗███████╗╚██████╔╝   ██║   ██║  ██║
+ ╚═════╝╚═╝  ╚═╝   ╚═╝   ╚═╝        ╚═╝    ╚═════╝ ╚══════╝╚══════╝╚══════╝ ╚═════╝    ╚═╝   ╚═╝  ╚═╝
+```
+[![GitHub](https://img.shields.io/badge/GitHub-CryptoSleuth-black?style=flat-square&logo=github)](https://github.com/yomazini/CryptoSleuth)
+[![Status](https://img.shields.io/badge/Status-Production-success)](https://github.com/yomazini/CryptoSleuth)
+
+**Professional cryptocurrency wallet intelligence for OSINT investigations.** Validate, analyze, and track crypto wallets across major blockchains.
+
+**Investigation Capabilities:**
+- 🔍 **Multi-Chain Validation** - Bitcoin, Ethereum, Litecoin, Dogecoin, Cardano, Solana
+- 💰 **Balance & Transaction Analysis** - Real-time balance checking and historical tracking
+- 📊 **Activity Profiling** - Wallet age, transaction patterns, risk assessment
+- 🎯 **OSINT Intelligence** - Comprehensive wallet behavior analysis
+- 📤 **Export & Integration** - JSON/CSV reports for further investigation
+
+**Perfect Companion:** Seamlessly extends RedNexusPro's crypto wallet extraction with deep blockchain intelligence.
+
+**The Investigation Pipeline:**
+```
+RedNexusPro (Extract Wallets) → CryptoSleuth (Investigate & Validate) → Intelligence Reports
+```
+
+---
+
 ## 🚀 Quick Start
 
 ### One-Command Installation For Each Tool
@@ -141,6 +174,7 @@
 | 🔴 **[RedScraperPro](https://github.com/yomazini/RedScraperPro)** | **Data Collection** | ✅ Live |
 | 🔵 **[RedOceanRadar](https://github.com/yomazini/RedOceanRadar)** | **Strategic Analysis** | 🧪 Beta (Not Stable) |
 | ⚫ **[RedNexusPro](https://github.com/yomazini/RedNexusPro)** | **Contact & Lead Generation** | ✅ Live |
+| 🟡 **[CryptoSleuth](https://github.com/yomazini/CryptoSleuth)** | **Cryptocurrency Intelligence** | ✅ Live |
 
 </div>
 
@@ -156,6 +190,7 @@
 - Create custom analytics dashboards with real-time sentiment
 - Automate competitive monitoring and alerting systems
 - Build SaaS products with embedded market intelligence
+- Add blockchain investigation features to security tools
 
 **Technical Advantages:**
 - Complete source code access for customization
@@ -172,6 +207,7 @@
 - Discover market gaps competitors haven't addressed
 - Test product ideas before committing development resources
 - Find your Blue Ocean strategy through data, not guesswork
+- Investigate crypto market opportunities and wallet behaviors
 
 **Strategic Outcomes:**
 - Reduced product-market fit risk
@@ -188,6 +224,7 @@
 - Track campaign impact through before/after conversation analysis
 - Identify competitor weaknesses for positioning opportunities
 - Optimize content strategy based on topic modeling
+- Investigate crypto influencer networks and wallet activities
 
 **Marketing Applications:**
 - Brand reputation monitoring
@@ -197,12 +234,30 @@
 
 ---
 
+### 🔐 For Security Researchers & OSINT Professionals
+
+**Comprehensive investigation toolkit:**
+- Extract and analyze social media conversations at scale
+- Validate and track cryptocurrency wallets across blockchains
+- Map influencer networks and connection patterns
+- Investigate suspicious wallet activities and transaction flows
+- Build complete intelligence profiles from multiple data sources
+
+**Investigation Advantages:**
+- Multi-platform data collection and correlation
+- Blockchain forensics and wallet analysis
+- Contact extraction and verification
+- Privacy-respecting, legal compliance
+
+---
+
 ### 🎓 For Academic Researchers
 
 **Publication-ready datasets with ethical compliance:**
 - Access large-scale authentic social conversation data
 - Reproducible research with complete documentation
 - Cross-community behavioral analysis capabilities
+- Blockchain analysis for cryptocurrency research
 
 ---
 
@@ -287,12 +342,13 @@ Have questions about implementation, strategic frameworks, or technical integrat
 - Use rate limiting and courtesy delays
 - Honor private community boundaries
 - Maintain proper attribution for research
+- Use blockchain data responsibly and legally
 
 ### ⚠️ Responsible Use
 
-This Ecosystem is designed for legitimate business intelligence, academic research, and professional development. Users are responsible for compliance with applicable laws and platform policies.
+This Ecosystem is designed for legitimate business intelligence, academic research, professional development, and legal OSINT investigations. Users are responsible for compliance with applicable laws and platform policies.
 
-**I am Not Resposible nor the comminity for any misuse of these tools**
+**I am Not Responsible nor the community for any misuse of these tools**
 
 ---
 
