@@ -16,7 +16,6 @@
 
 ---
 
----
 
 ## 🌊 What is RedIntel-Suite?
 
