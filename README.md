@@ -365,6 +365,9 @@ This Ecosystem is designed for legitimate business intelligence, academic resear
 
 ## **RedIntel-Suite: Where strategic intelligence meets open-source innovation**
 
+![RedIntel-Suite vid](vid.gif)
+
+
 **Built with ❤️ for professionals who value strategic intelligence**
 
 
